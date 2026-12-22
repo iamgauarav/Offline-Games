@@ -1,0 +1,6 @@
+{
+  "name": "ParlorBox",
+  "description": "An offline multi-game tabletop collection featuring Ludo, Snake & Ladder, Block Puzzle, and Business Tycoon with local pass-and-play multiplayer and smart AI opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

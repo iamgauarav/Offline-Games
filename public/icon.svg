@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F141C"/>
+  <rect x="44" y="44" width="424" height="424" rx="88" fill="#18202B" stroke="#2D3A4D" stroke-width="6"/>
+  <!-- 4 Tabletop Jewel Quadrants -->
+  <rect x="116" y="116" width="128" height="128" rx="28" fill="#E11D48"/>
+  <circle cx="180" cy="180" r="24" fill="#FFF1F2"/>
+  <rect x="268" y="116" width="128" height="128" rx="28" fill="#059669"/>
+  <circle cx="332" cy="180" r="24" fill="#ECFDF5"/>
+  <rect x="116" y="268" width="128" height="128" rx="28" fill="#D97706"/>
+  <circle cx="180" cy="332" r="24" fill="#FFFBEB"/>
+  <rect x="268" y="268" width="128" height="128" rx="28" fill="#2563EB"/>
+  <circle cx="332" cy="332" r="24" fill="#EFF6FF"/>
+  <!-- Center Ivory Die Emblem -->
+  <rect x="210" y="210" width="92" height="92" rx="22" fill="#F8FAFC" stroke="#0F141C" stroke-width="10"/>
+  <circle cx="256" cy="256" r="11" fill="#0F141C"/>
+  <circle cx="234" cy="234" r="7" fill="#0F141C"/>
+  <circle cx="278" cy="278" r="7" fill="#0F141C"/>
+</svg>
